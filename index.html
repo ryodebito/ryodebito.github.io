@@ -352,7 +352,10 @@
 
     <section class="section">
       <p class="section-title">お問い合わせ</p>
-      <form action="https://formspree.io/f/fu201235@n-fukushi.ac.jp" method="POST" class="contact-form">
+      <form action="https://formsubmit.co/fu201235@n-fukushi.ac.jp" method="POST" class="contact-form">
+        <input type="hidden" name="_subject" value="ホームページからお問い合わせがあります">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://ryodebito.github.io">
         <div class="form-group">
           <label class="form-label">お名前</label>
           <input type="text" name="name" required placeholder="山田 太郎" class="form-input">
